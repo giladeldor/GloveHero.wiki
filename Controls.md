@@ -1,3 +1,5 @@
+# Controls
+
 A page that shows the navigation controls of the glove.
 
 ![m_controls-glove](https://github.com/giladeldor/GloveHero/assets/63351212/20e589cb-a7c7-4e9b-b545-3be72914db3b)
