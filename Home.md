@@ -8,4 +8,4 @@ The project acts as a gamification of the rehabilitation tasks, as the motions a
 
 Components included in the project:
 1. [[The glove|The-Glove]]
-2. The app - 
+2. [[The app|The-App]] 
