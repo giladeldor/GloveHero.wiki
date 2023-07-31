@@ -1,1 +1,17 @@
 # Recording Mode
+
+## Add the screens
+
+In recording mode, the user can record the inputs that the player will see in single-player mode.
+
+Recording mode is the heart of the project, the player can suit the game for himself/herself.
+
+A patient that can barely move his fingers, will opt to limit the speed of taps that will be presented, while a nearly healed patient would try to challenge himself/herself.
+
+## add carousel of songs
+
+The user can choose a specific song from the carousel of songs, and record it according to his/her beat - which makes for the perfect match.
+
+## add the recording mode page
+
+After the song was recorded, the taps that the user did are the presses that appear in [[Single Player Mode|Single-Player-Mode]]
