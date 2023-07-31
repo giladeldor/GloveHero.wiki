@@ -10,6 +10,10 @@ The glove is built from the following components:
 
 # Setup
 Download platform.io and flush the code to the ESP.
+While not connected to the app, the glove will be in [[Offline Mode|Offline-Mode]].
+
+# How To Use
+Connecting the fitting finger to the thumb acts as an input for both the [[Offline Mode|Offline-Mode]] and [[the app|The-App]].
 
 # BLE
 The glove acts as a [BLE peripheral device](https://skills.microchip.com/android-development-process-for-bm70-rn4870/695181) and exposes characteristics that update when a touch is detected, and can be used to control the LEDs on the glove.
