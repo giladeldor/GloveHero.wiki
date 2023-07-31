@@ -20,7 +20,7 @@ By using the [touch pins](https://docs.espressif.com/projects/esp-idf/en/latest/
 The conductive pads on each finger (apart from the thumb) is connected to a touch pin with conductive thread, while the thumb is connected to the GND pin.
  
 # LEDs
-The leds on the glove are used to provide feedback to the user.
+The leds on the glove are used to provide feedback to the user during single player mode.
 
 # Modes
 The glove has two modes of operation:
