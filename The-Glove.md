@@ -1,6 +1,7 @@
 # The Glove
 
-![m_front glove](https://github.com/giladeldor/GloveHero/assets/63351212/41dc1548-52bd-4f2c-a311-9b416e621918) ![m_back glove](https://github.com/giladeldor/GloveHero/assets/63351212/75ff0a6f-d399-4301-ab39-f09a75b191d2)
+![m_back glove](https://github.com/giladeldor/GloveHero/assets/63351212/d5e972ff-0421-46bb-a8c9-0d9dfc5de3f8)
+![m_front glove](https://github.com/giladeldor/GloveHero/assets/63351212/9bfe781f-55e2-4fa4-a6d0-8a0d43b4d4d2)
 
 
 We took a mundane glove and placed on top of it an ESP32 controller, strips of LEDs, conductor pads, and conductor threads.   
