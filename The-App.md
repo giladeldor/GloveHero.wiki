@@ -1,5 +1,13 @@
 The app is a ["Guitar Hero"-like](https://www.youtube.com/watch?v=i50jKW1b8HM&t=70s) game which can be navigated and played using [[the glove|The-Glove]], communicating through BLE.
 
+# Setup
+Download Flutter, build the app and run it on your mobile device.
+
+# How To Use
+Setup [[the glove|The-Glove]].  
+Open the app and wait for it to connect to the glove.  
+While not connected to the glove the patient can see the [[Leaderboard|Leaderboard]], [[Statistics|Statistics]] and [[Controls|Controls]].
+
 # Playable modes
 
 * [[Recording Mode|Recording-Mode]] - allows recording the taps for a song that can be played later.
