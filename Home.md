@@ -8,3 +8,4 @@ The project acts as a gamification of the rehabilitation tasks, as the motions a
 The project is comprised of two components:
 1. [[The glove|The-Glove]] - a custom built glove that is the physical medium with which the patient interacts.
 2. [[The app|The-App]]  - a cross-platform mobile application that seamlessly interacts with the glove to provide a fun rehabilitation experience. 
+
