@@ -1,6 +1,6 @@
 # Single Player Mode
 
-In single-player mode, the user can play the inputs that the player has recorded in Recording mode.
+In single-player mode, the user can play the inputs that the player has recorded in single-player mode.
 
 Single-player mode is the place where the user can test himself/herself, this mode adds a competitive vibe to the rehabilitation.
 
@@ -9,8 +9,9 @@ The user can choose to perfect a specific song out of the given songs, or try th
 
 https://github.com/giladeldor/GloveHero/assets/53226038/3b7f7a56-72e4-44e0-a4c6-d321f2630ea3
 
+The user needs to tap the right finger at the right time, presented to him in a waterfall manner on the screen.
 
-In the middle of the game, after each tap the LEDs on the glove will give the user indication how accurate the tap was, green representing best, blue ok, and red being a miss.
+During the game, after each tap the LEDs on the glove will give the user indication how accurate the tap was, green representing best, blue ok, and red being a miss.
 
 
 https://github.com/giladeldor/GloveHero/assets/53226038/01ca6363-4538-469d-998b-59751208f1db
