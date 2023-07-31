@@ -1,6 +1,6 @@
 # Offline Mode
 
-## add video 
+## Offline Mode Demo[https://github.com/giladeldor/GloveHero/assets/53226038/b74f02a4-0ea9-4c30-afd2-23ef16d97a49]
 
 Offline mode acts as a loading screen minigame. before the app is up, the user can play a reaction-based game.
 
@@ -12,3 +12,4 @@ The game goes as follows:
 4. When the user misses the press, all of the LEDs will flash in red color 3 times, and the game will reset and start again.
 
 The game will stop instantly as soon as the app has connected.
+
