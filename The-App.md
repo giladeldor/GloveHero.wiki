@@ -17,7 +17,7 @@ Recording mode is the heart of the project, the player can suit the game for him
 
 A patient that can barely move his fingers, will opt to limit the speed of taps that will be presented, while a nearly healed patient would try to challenge himself/herself.
 
-## add carousel of songs
+### add carousel of songs
 
 The user can choose a specific song from the carousel of songs, and record it according to his/her beat - which makes for the perfect match.
 
