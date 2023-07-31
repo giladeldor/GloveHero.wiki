@@ -4,5 +4,7 @@ The app contains the game itself, the app can be navigated with the use of the g
 
 ## Playable modes:
 
-### Recording Mode:
-In this mode allows record the
+### [[Recording Mode|Recording-Mode]]
+### [[Single Player Mode|Single-Player-Mode]]
+### [[Statistics|Statistics]]
+### [[Leaderboard|Leaderboard]]
