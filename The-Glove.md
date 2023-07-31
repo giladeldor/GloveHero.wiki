@@ -1,20 +1,35 @@
 # The Glove
 
+The glove is built from the following components:
+* Mundane glove.
+* Conductive fabric strips.
+* Conductive thread.
+* 4 RGB LEDs.
+* ESP32 micro-controller.
+
 ![m_back glove](https://github.com/giladeldor/GloveHero/assets/63351212/e4f80f7e-16fc-4afd-9d75-55c0b2ad622a)
 ![m_front glove](https://github.com/giladeldor/GloveHero/assets/63351212/72a19b48-cc03-4c5e-be69-b529821c33ac)
 
-We took a mundane glove and placed on top of it an ESP32 controller, strips of LEDs, conductor pads, and conductor threads.   
+### BLE
+The glove acts as a [BLE peripheral device](https://skills.microchip.com/android-development-process-for-bm70-rn4870/695181) and exposes characteristics that update when a touch is detected, and can be used to control the LEDs on the glove.
+By exposing the glove as a BLE device we ensure that there is no tight coupling between the glove and the app, and the glove may be used for any other app.
 
+### Touch pins
+By using the [touch pins](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/touch_pad.html) on the ESP32 we can detect changes in capacitance that occur when we touch any of the fingers with the thumb.  
+The conductive pads on each finger (apart from the thumb) is connected to a touch pin with conductive thread, while the thumb is connected to the GND pin.
+ 
+### LEDs
+The leds on the glove are used to provide feedback to the user.
 
-The glove allows you to control an app that the game runs on, navigating the app with the inputs from your hands and playing the game itself.  
+### Modes
+The glove has two modes of operation:
 
+An [[Offline Mode|Offline-Mode]] - where the glove works alone and plays a mini-game that improves reaction-time and finger dexterity.
 
-During the games, the strips of LEDs are giving you an indication of whether your inputs were good or not.
+Connected mode - the glove is connected to a BLE central device and acts as a BLE peripheral.  
+In this mode, the glove is used to control the app, navigation and gameplay.  
+The LEDs are used to provide feedback about the quality of the touches.
 
-The game revolves around the basic controls of the game:
+The navigation is as follows:
 
 ![m_controls-glove](https://github.com/giladeldor/GloveHero/assets/63351212/20e589cb-a7c7-4e9b-b545-3be72914db3b)
-
-The controls are being performed by connecting with the chosen finger and your thumb, all the fingers have conducted fabric in their tips - and when the fabrics touch, the measure capacitance changes, and the tap is recognized and this is how we know what is the need action.
-
-If the app is not connected, the glove plays infinitely what is being detailed in [[Offline Mode|Offline-Mode]]
