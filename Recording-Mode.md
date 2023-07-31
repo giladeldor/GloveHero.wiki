@@ -16,4 +16,4 @@ The user can choose a specific song from the carousel of songs, and record it ac
 https://github.com/giladeldor/GloveHero/assets/53226038/5c904a70-ba6d-4982-8e88-ceec8b3b6710
 
 
-After the song was recorded, the user rate how difficult the recording was, and the song that the user did the presses for, appear in [[Single Player Mode|Single-Player-Mode]]
+After the song is recorded, the user rates how difficult the recording was, and the recording will be available in [[Single Player Mode|Single-Player-Mode]].
