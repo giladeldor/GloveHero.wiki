@@ -10,18 +10,18 @@ The glove is built from the following components:
 ![m_back glove](https://github.com/giladeldor/GloveHero/assets/63351212/e4f80f7e-16fc-4afd-9d75-55c0b2ad622a)
 ![m_front glove](https://github.com/giladeldor/GloveHero/assets/63351212/72a19b48-cc03-4c5e-be69-b529821c33ac)
 
-### BLE
+## BLE
 The glove acts as a [BLE peripheral device](https://skills.microchip.com/android-development-process-for-bm70-rn4870/695181) and exposes characteristics that update when a touch is detected, and can be used to control the LEDs on the glove.
 By exposing the glove as a BLE device we ensure that there is no tight coupling between the glove and the app, and the glove may be used for any other app.
 
-### Touch pins
+## Touch pins
 By using the [touch pins](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/touch_pad.html) on the ESP32 we can detect changes in capacitance that occur when we touch any of the fingers with the thumb.  
 The conductive pads on each finger (apart from the thumb) is connected to a touch pin with conductive thread, while the thumb is connected to the GND pin.
  
-### LEDs
+## LEDs
 The leds on the glove are used to provide feedback to the user.
 
-### Modes
+## Modes
 The glove has two modes of operation:
 
 An [[Offline Mode|Offline-Mode]] - where the glove works alone and plays a mini-game that improves reaction-time and finger dexterity.
