@@ -1,5 +1,5 @@
 # Glove configuration
-The 
+The parameters of the work of the ESP and the glove
 
 * `BAUD_RATE` - The rate used for serial communication with the ESP32 on the glove (debug only).
 
