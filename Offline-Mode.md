@@ -1,6 +1,11 @@
 # Offline Mode
 
-## Offline Mode Demo[https://github.com/giladeldor/GloveHero/assets/53226038/b74f02a4-0ea9-4c30-afd2-23ef16d97a49]
+
+
+https://github.com/giladeldor/GloveHero/assets/53226038/2c822e3b-4a1a-4185-b2e1-8e99b6d700c4
+
+
+
 
 Offline mode acts as a loading screen minigame. before the app is up, the user can play a reaction-based game.
 
