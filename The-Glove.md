@@ -38,3 +38,8 @@ The LEDs are used to provide feedback about the quality of touches.
 The navigation is as follows:
 
 ![m_controls-glove](https://github.com/giladeldor/GloveHero/assets/63351212/20e589cb-a7c7-4e9b-b545-3be72914db3b)
+
+# Schematics
+![image](https://github.com/giladeldor/GloveHero/assets/22302978/a9ba1236-8d9c-45b6-926d-525a30b219bd)
+
+![image](https://github.com/giladeldor/GloveHero/assets/22302978/dcac5118-e9de-4c2a-9c64-24186c93ce90)
