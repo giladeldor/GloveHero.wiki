@@ -9,3 +9,6 @@ The project is comprised of two components:
 1. [[The glove|The-Glove]] - a custom built glove that is the physical medium with which the patient interacts.
 2. [[The app|The-App]]  - a cross-platform mobile application that seamlessly interacts with the glove to provide a fun rehabilitation experience. 
 
+# State Machine
+
+![State Machine](https://github.com/giladeldor/GloveHero/assets/53226038/dbc7e63e-12ef-4652-a122-ece5978e9fca)
