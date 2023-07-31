@@ -29,7 +29,7 @@ An [[Offline Mode|Offline-Mode]] - where the glove works alone and plays a mini-
 
 Connected mode - the glove is connected to a BLE central device and acts as a BLE peripheral.  
 In this mode, the glove is used to control the app, navigation and gameplay.  
-The LEDs are used to provide feedback about the quality of the touches.
+The LEDs are used to provide feedback about the quality of touches.
 
 The navigation is as follows:
 
