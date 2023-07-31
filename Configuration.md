@@ -22,5 +22,3 @@ The
   * `RING_FINGER_PIN`    
   * `MIDDLE_FINGER_PIN`  
   * `INDEX_PIN`  
-
-# App configuration
