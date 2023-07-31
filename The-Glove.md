@@ -10,4 +10,10 @@ The glove allows you to control an app that the game runs on, navigating the app
 
 During the games, the strips of LEDs are giving you an indication of whether your inputs were good or not.
 
-[[Offline Mode|Offline-Mode]]
+The game revolves around the basic controls of the game:
+
+#add controls
+
+The controls are being performed by connecting with the chosen finger and your thumb, all the fingers have conducted fabric in their tips - and when the fabrics touch, the measure capacitance changes, and the tap is recognized and this is how we know what is the need action.
+
+If the app is not connected, the glove plays infinitely what is being detailed in [[Offline Mode|Offline-Mode]]
