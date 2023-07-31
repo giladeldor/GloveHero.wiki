@@ -14,4 +14,4 @@ The user can choose a specific song from the carousel of songs, and record it ac
 
 ## add the recording mode page
 
-After the song was recorded, the taps that the user did are the presses that appear in [[Single Player Mode|Single-Player-Mode]]
+After the song was recorded, the user rate how difficult the recording was, and the taps that the user did the presses that appear in [[Single Player Mode|Single-Player-Mode]]
