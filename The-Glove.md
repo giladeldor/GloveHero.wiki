@@ -8,6 +8,9 @@ The glove is built from the following components:
 ![m_back glove](https://github.com/giladeldor/GloveHero/assets/63351212/e4f80f7e-16fc-4afd-9d75-55c0b2ad622a)
 ![m_front glove](https://github.com/giladeldor/GloveHero/assets/63351212/72a19b48-cc03-4c5e-be69-b529821c33ac)
 
+# Setup
+Download platform.io and flush the code to the ESP.
+
 # BLE
 The glove acts as a [BLE peripheral device](https://skills.microchip.com/android-development-process-for-bm70-rn4870/695181) and exposes characteristics that update when a touch is detected, and can be used to control the LEDs on the glove.
 By exposing the glove as a BLE device we ensure that there is no tight coupling between the glove and the app, and the glove may be used for any other app.
