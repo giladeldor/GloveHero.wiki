@@ -1,11 +1,10 @@
 # Glove Hero
-Glove Up, Rock On!
 
-
+> :guitar: Glove Up, Rock On! :rocket:
 
 Glove Hero is a project that helps patients rehabilitate their hands with basic motions.  
 The project acts as a gamification of the rehabilitation tasks, as the motions are integrated in the game seamlessly.
 
-Components included in the project:
-1. [[The glove|The-Glove]]
-2. [[The app|The-App]] 
+The project is comprised of two components:
+1. [[The glove|The-Glove]] - a custom built glove that is the physical medium with which the patient interacts.
+2. [[The app|The-App]]  - a cross-platform mobile application that seamlessly interacts with the glove to provide a fun rehabilitation experience. 
