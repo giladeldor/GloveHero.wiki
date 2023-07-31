@@ -10,5 +10,5 @@ The project is comprised of two components:
 2. [[The app|The-App]]  - a cross-platform mobile application that seamlessly interacts with the glove to provide a fun rehabilitation experience. 
 
 # State Machine
+![App state machine](https://github.com/giladeldor/GloveHero/assets/22302978/1f69068d-dfeb-435a-91aa-0e70f9bb9d92)![Glove state machine](https://github.com/giladeldor/GloveHero/assets/22302978/ab441ffb-de41-4f87-93b6-8c92bcd4a96f)
 
-![State Machine](https://github.com/giladeldor/GloveHero/assets/53226038/dbc7e63e-12ef-4652-a122-ece5978e9fca)
