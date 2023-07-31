@@ -8,7 +8,7 @@ Setup [[the glove|The-Glove]].
 Open the app and wait for it to connect to the glove.  
 While not connected to the glove the patient can see the [[Leaderboard|Leaderboard]], [[Statistics|Statistics]] and [[Controls|Controls]].
 
-# Playable modes
+# Playable Modes
 
 * [[Recording Mode|Recording-Mode]] - allows recording the taps for a song that can be played later.
 * [[Single Player Mode|Single-Player-Mode]] - play the recorded taps for a specific song.
