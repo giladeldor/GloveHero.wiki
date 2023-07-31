@@ -19,7 +19,7 @@ Connecting the fitting finger to the thumb acts as an input for both the [[Offli
 The glove acts as a [BLE peripheral device](https://skills.microchip.com/android-development-process-for-bm70-rn4870/695181) and exposes characteristics that update when a touch is detected, and can be used to control the LEDs on the glove.
 By exposing the glove as a BLE device we ensure that there is no tight coupling between the glove and the app, and the glove may be used for any other app.
 
-# Touch pins
+# Touch Pins
 By using the [touch pins](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/touch_pad.html) on the ESP32, we can detect changes in capacitance that occur when we touch any of the fingers with the thumb.  
 The conductive pads on each finger (apart from the thumb) is connected to a touch pin with conductive thread, while the thumb is connected to the GND pin.
  
