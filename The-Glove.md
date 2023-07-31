@@ -9,7 +9,7 @@ The glove is built from the following components:
 ![m_front glove](https://github.com/giladeldor/GloveHero/assets/63351212/72a19b48-cc03-4c5e-be69-b529821c33ac)
 
 # Setup
-Download platform.io and flush the code to the ESP.
+Download and install `platform.io` and flash the code to the ESP32.
 While not connected to the app, the glove will be in [[Offline Mode|Offline-Mode]].
 
 # How To Use
