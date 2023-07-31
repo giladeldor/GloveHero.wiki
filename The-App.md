@@ -9,4 +9,4 @@ The app is a ["Guitar Hero"-like](https://www.youtube.com/watch?v=i50jKW1b8HM&t=
 
 * [[Statistics|Statistics]] - Show statistics regarding the accuracy of each finger and for each song.
 * [[Leaderboard|Leaderboard]] - See the top-ten players for each song.
-* [[Controls|Controls]] - Show the controls of the glove.
+* [[Controls|Controls]] - Show the navigation controls of the glove.
