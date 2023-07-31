@@ -13,7 +13,7 @@ During the games, the strips of LEDs are giving you an indication of whether you
 
 The game revolves around the basic controls of the game:
 
-![m_controls-glove](https://github.com/giladeldor/GloveHero/assets/63351212/93e6ee22-cd7c-40fc-a432-139a3ffdf3a7)
+![Uploading m_controls-glove.jpg…]()
 
 The controls are being performed by connecting with the chosen finger and your thumb, all the fingers have conducted fabric in their tips - and when the fabrics touch, the measure capacitance changes, and the tap is recognized and this is how we know what is the need action.
 
