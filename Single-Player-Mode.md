@@ -1,6 +1,6 @@
 # Single Player Mode
 
-In single-player mode, the user can play the inputs that the player has recorded in single-player mode.
+In single-player mode, the user can play the inputs that the player has recorded in Recording mode.
 
 Single-player mode is the place where the user can test himself/herself, this mode adds a competitive vibe to the rehabilitation.
 
