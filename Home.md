@@ -7,7 +7,7 @@ Glove Hero is a project that helps patients rehabilitate their hands with basic 
 The project acts as a gamification of the rehabilitation tasks, as the motions are integrated in the game seamlessly.
 
 Components included in the project:
-1. The glove - 
+1. The glove
 2. The app - The app contains the game itself, the app can be navigated with the use of the glove. Available app modes: Single player, Recording, Stats, Leaderboard, Controls. 
 
 ## Playable modes:
